@@ -35,15 +35,15 @@ Exemplo de jogo confeccionado baseado em Cheese Chase - https://scratch.mit.edu/
 - [Projeto 10] Jogo da Cobrinha:
 Exemplo de jogo confeccionado envolvendo a Biologia Molecular - https://scratch.mit.edu/projects/1239876315
 
-- [Projeto 10] Jogo "Food Drop":
+- [Projeto 11] Jogo "Food Drop":
 Exemplo de jogo confeccionado envolvendo a Biologia Molecular - https://scratch.mit.edu/projects/1239877021
 
-- [Projeto 10] Jogo "O Sistema Imune":
+- [Projeto 12] Jogo "O Sistema Imune":
 Exemplo de jogo confeccionado envolvendo a Biologia Molecular - https://scratch.mit.edu/projects/1239880791
 
 
 
 **Documentos Python:**
 
-- [Projeto 11] Notebook Python Exercises:
+- [Projeto 13] Notebook Python Exercises:
 Exemplo de exercícios que foram aplicados nas aulas de Python combinando a Biologia com as habilidades de programação - https://colab.research.google.com/drive/1GWwmdRyR2jDRt3sIpTxwFduAxodYuHB9?usp=sharing
